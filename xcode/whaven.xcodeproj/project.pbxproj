@@ -39,6 +39,8 @@
 		AB1320592B89DCF400530E73 /* version.c in Sources */ = {isa = PBXBuildFile; fileRef = AB1320572B89DCF400530E73 /* version.c */; };
 		AB17554425AC812300C581C8 /* whaven.c in Sources */ = {isa = PBXBuildFile; fileRef = AB9E4AC82312995E0008A90E /* whaven.c */; };
 		AB1755BA25B9BD0800C581C8 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB9E4AC42312976F0008A90E /* Images.xcassets */; };
+		AB1EE0A830C77581004248F1 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB1EE0A730C77581004248F1 /* UniformTypeIdentifiers.framework */; };
+		AB1EE0A930C77588004248F1 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB1EE0A730C77581004248F1 /* UniformTypeIdentifiers.framework */; };
 		AB3AE6C21A4D423600CE4329 /* b5compat.c in Sources */ = {isa = PBXBuildFile; fileRef = AB3AE6C11A4D423600CE4329 /* b5compat.c */; };
 		AB7F67A72B6BDA0F00CF1300 /* datascan.c in Sources */ = {isa = PBXBuildFile; fileRef = AB7F67A62B6BDA0F00CF1300 /* datascan.c */; };
 		AB807458296AAD9B00CA6B33 /* whsmk.c in Sources */ = {isa = PBXBuildFile; fileRef = AB807450296AAAC900CA6B33 /* whsmk.c */; };
@@ -248,6 +250,7 @@
 		AB17554A25AC898300C581C8 /* JFWitchaven.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = JFWitchaven.entitlements; sourceTree = "<group>"; };
 		AB17555F25AC8B8800C581C8 /* version.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = version.h; sourceTree = "<group>"; };
 		AB1755AE25B8510100C581C8 /* Build Editor for JFWitchaven.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Build Editor for JFWitchaven.entitlements"; sourceTree = "<group>"; };
+		AB1EE0A730C77581004248F1 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
 		AB3AE6C11A4D423600CE4329 /* b5compat.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = b5compat.c; sourceTree = "<group>"; };
 		AB5BD5FD23123FA500BC4BEF /* version-auto.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "version-auto.c"; sourceTree = "<group>"; };
 		AB7F67A62B6BDA0F00CF1300 /* datascan.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = datascan.c; sourceTree = "<group>"; };
@@ -295,6 +298,7 @@
 				ABB2756A25C0285D006709E2 /* libjfaudiolib.a in Frameworks */,
 				ABC75BE01A49C347007D0D43 /* AppKit.framework in Frameworks */,
 				ABC75BE11A49C36C007D0D43 /* SDL2.framework in Frameworks */,
+				AB1EE0A830C77581004248F1 /* UniformTypeIdentifiers.framework in Frameworks */,
 				ABB2756C25C02867006709E2 /* AudioToolbox.framework in Frameworks */,
 				ABB2756E25C0286E006709E2 /* AudioUnit.framework in Frameworks */,
 			);
@@ -304,6 +308,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AB1EE0A930C77588004248F1 /* UniformTypeIdentifiers.framework in Frameworks */,
 				ABD03E7E1A5274910012B9D1 /* libengine.a in Frameworks */,
 				ABD03E7C1A5274910012B9D1 /* libeditor.a in Frameworks */,
 				ABD03E7D1A5274910012B9D1 /* libeditorsupp.a in Frameworks */,
@@ -346,6 +351,7 @@
 		ABB2756925C0285D006709E2 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				AB1EE0A730C77581004248F1 /* UniformTypeIdentifiers.framework */,
 				ABB2756D25C0286E006709E2 /* AudioUnit.framework */,
 				ABB2756B25C02867006709E2 /* AudioToolbox.framework */,
 			);
@@ -836,7 +842,7 @@
 					../jfbuild/include,
 					../jfaudiolib/include,
 				);
-				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				ONLY_ACTIVE_ARCH = YES;
 				WARNING_CFLAGS = (
 					"-W",
@@ -869,7 +875,7 @@
 					../jfbuild/include,
 					../jfaudiolib/include,
 				);
-				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				WARNING_CFLAGS = (
 					"-W",
 					"-Wall",
